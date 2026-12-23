@@ -1,7 +1,7 @@
 # My Learning Journey
 
 ## Introduction
-Hello! My name is [Your Name].
+Hello! My name is Pravin Nikam.
 I am an engineering student learning
 Python Programming and Full Stack Development.
 
